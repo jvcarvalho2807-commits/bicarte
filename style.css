@@ -3,5 +3,17 @@
     padding: 0;
    list-style: none;
    text-decoration: none;
-   color: black;
+   color: #000000;
+}
+
+header{
+    background-color: rgb(17, 17,17);
+    padding: 0 230px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    a{
+        color:#ffffff
+    }
 }
